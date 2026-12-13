@@ -3,6 +3,8 @@
 A Python optimisation model that decides **where to open EV charging stations** so that the total demand-weighted travel distance for users is as small as possible. Built as a p-median mixed-integer linear program (MILP) using PuLP.
 
 *Summer Training-I, 2026 | Jaypee Institute of Information Technology, Noida*
+
+
 *Group project with Krishna Yadav.*
 
 ## Problem
